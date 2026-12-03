@@ -10,7 +10,7 @@ This is where I put the tools I build that are not under NDA. Code and synthetic
 | Project | What it does | Stack |
 |---|---|---|
 | [Open answers map](https://github.com/Uwolfson/open-answers-map) | Codes open-ended survey answers. Builds tags automatically so that they differ between respondent segments, and gives the researcher a word map to select words and turn them into tags. Runs locally, answers are not sent anywhere. | R, Shiny, Python |
-| [Chart gallery](https://github.com/Uwolfson/chart-gallery) | Twenty-six reusable chart recipes for survey and behavioural analysis: what moves a metric, how rule-based segments split, what a segment does over time, where people flow. Every chart has a demo on synthetic data. | JavaScript, ECharts |
+| [Chart gallery](https://github.com/Uwolfson/chart-gallery) | Twenty-six reusable chart recipes for survey and behavioural analysis: what moves a metric, how rule-based segments split, what a segment does over time, where people flow. [Live demo](https://uwolfson.github.io/chart-gallery/) on synthetic data. | JavaScript, ECharts |
 
 ## Side projects
 
